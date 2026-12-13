@@ -41,13 +41,13 @@
 <h3>Kısaca</h3>
 <ul>
   <li>Hesap açmanız, giriş yapmanız ya da e-posta vermeniz gerekmez.</li>
-  <li>Girdiğiniz her şey <strong>telefonunuzda</strong> saklanır. Uygulamanın bir sunucusu yoktur. İnternet yalnızca, siz açarsanız, yedeğinizi kendi Google Drive'ınıza yüklemek için kullanılır.</li>
+  <li>Girdiğiniz her şey <strong>telefonunuzda</strong> saklanır. Uygulamanın bir sunucusu yoktur. İnternet yalnızca, siz açarsanız, yedeğinizi kendi Google Drive'ınıza yüklemek ve kayıtlarınızı kendi telefonlarınız arasında Google Drive üzerinden eşitlemek için kullanılır.</li>
   <li>Geliştirici olarak hiçbir kişisel veriyi toplamıyor, görmüyor, satmıyor veya üçüncü taraflarla paylaşmıyoruz.</li>
   <li>Reklam, analiz (istatistik) veya kullanıcı takibi yapan hiçbir araç kullanılmaz.</li>
 </ul>
 
 <h3>Uygulamada sakladığınız bilgiler</h3>
-<p>Araç bilgileri (plaka, marka, model, kilometre vb.), hatırlatma tarihleri, servis ve poliçe kayıtları, acente telefonları, kaza kayıtları (karşı tarafın bilgileri ve kaza konumu dahil), eklediğiniz fotoğraf ve belgeler cihazınızdaki uygulama alanında saklanır. Bu bilgileri yalnızca siz görürsünüz; uygulamadan silebilir ya da uygulamayı kaldırarak tamamen silebilirsiniz.</p>
+<p>Araç bilgileri (plaka, marka, model, kilometre vb.), hatırlatma tarihleri, servis ve poliçe kayıtları, acente telefonları, kaza kayıtları (karşı tarafın bilgileri ve kaza konumu dahil), eklediğiniz fotoğraf ve belgeler cihazınızdaki uygulama alanında saklanır. Bu bilgileri yalnızca siz görürsünüz. Uygulamada sildiğiniz kayıt, fotoğraf ve belgeler, yanlışlıkla silmeye karşı 30 gün boyunca "Son silinenler" bölümünde telefonunuzda kalır ve oradan geri getirilebilir; 30 gün sonra kalıcı olarak silinir. Beklemeden kalıcı silmek için "Son silinenler" bölümündeki "Hepsini şimdi sil" seçeneğini kullanabilirsiniz. Uygulamayı kaldırmak, telefondaki tüm verileri ve kopyaları siler.</p>
 <p>Kaza kaydında karşı tarafın adı ve telefonu gibi başka kişilere ait bilgileri girdiğinizde, bu bilgileri yalnızca kendi kaydınız için ve yürürlükteki mevzuata uygun şekilde kullanmak sizin sorumluluğunuzdadır.</p>
 
 <h3>İzinler ve neden istendikleri</h3>
@@ -62,7 +62,9 @@
 <h3>Yedekleme</h3>
 <ul>
   <li><strong>Uygulama içi yedek:</strong> "Yedek al" dediğinizde tüm verileriniz tek bir dosyada toplanır ve sizin seçtiğiniz yere (ör. Google Drive veya telefonunuz) kaydedilir. Bu dosyanın saklandığı hizmet, o hizmetin kendi gizlilik koşullarına tabidir.</li>
-  <li><strong>Google Drive'a otomatik yedek (isteğe bağlı):</strong> Yedekleme ekranında Google Drive'ı bağlarsanız, uygulama verilerinizin yedeğini (araç kayıtları, tarihler, belgeler, fotoğraflar ve kaza kayıtları dahil) doğrudan telefonunuzdan kendi Google Drive hesabınızdaki, yalnızca Carnelo'nun erişebildiği gizli uygulama klasörüne yükler. Bunun için Google'dan yalnızca bu klasöre erişim izni (<code>drive.appdata</code>) istenir; Drive'ınızdaki diğer dosyalarınız görülmez. Yedekler geliştiriciye veya başka bir sunucuya gönderilmez ve Google'ın kendi gizlilik koşullarına tabidir. Son üç yedek tutulur. Otomatik yedeği istediğiniz zaman "Bağlantıyı kes" ile kapatabilirsiniz; Drive'daki yedekleri Google Drive ayarlarındaki "Uygulamaları yönet" bölümünden silebilirsiniz.</li>
+  <li><strong>Telefondaki günlük kopyalar:</strong> Uygulama, kayıtlarınızın günde bir kopyasını ve her geri yüklemeden önce bir kopyasını telefonunuzdaki uygulama alanında saklar; son yedi kopya tutulur. Bu kopyalar telefondan çıkmaz, fotoğrafları içermez ve uygulama kaldırılınca silinir.</li>
+  <li><strong>Google Drive'a otomatik yedek (isteğe bağlı):</strong> Yedekleme ekranında Google Drive'ı bağlarsanız, uygulama verilerinizin yedeğini (araç kayıtları, tarihler, belgeler, fotoğraflar ve kaza kayıtları dahil) doğrudan telefonunuzdan kendi Google Drive hesabınızdaki, yalnızca Carnelo'nun erişebildiği gizli uygulama klasörüne yükler. Bunun için Google'dan yalnızca bu klasöre erişim izni (<code>drive.appdata</code>) istenir; Drive'ınızdaki diğer dosyalarınız görülmez. Yedekler geliştiriciye veya başka bir sunucuya gönderilmez ve Google'ın kendi gizlilik koşullarına tabidir. Yedeği olan son yedi günün her birinden bir yedek ve bunlardan önceki üç hafta için haftada bir yedek olmak üzere en fazla 10 yedek tutulur; daha eskileri otomatik silinir. Fotoğraf ve belgeler her yedekte tekrar yüklenmez, aynı klasörde bir kez saklanır ve hiçbir yedekte kalmadığında silinir. Otomatik yedeği istediğiniz zaman "Bağlantıyı kes" ile kapatabilirsiniz; Drive'daki yedekleri Google Drive ayarlarındaki "Uygulamaları yönet" bölümünden silebilirsiniz.</li>
+  <li><strong>Telefonlarım arasında eşitle (isteğe bağlı):</strong> Drive yedeği açıkken bu seçeneği açarsanız, kayıtlarınızın ve dosyalarınızın bir kopyası aynı gizli uygulama klasörüne konur ve aynı Google hesabıyla bağlanan diğer telefonlarınızdaki Carnelo bu kopyayla kendini günceller. Silme işlemleri de bu yolla diğer telefonlarınıza ulaşır. Eşitlemeyi kapatabilir, Drive'daki eşitleme kopyasını Ayarlar'daki eşitleme ekranından silebilirsiniz.</li>
   <li><strong>Android otomatik yedekleme:</strong> Android, telefonunuzun bağlı olduğu Google hesabına uygulama verilerini yedekleyebilir. Carnelo'da bu yedek yalnızca kayıtları içeren veritabanını kapsar; fotoğraf ve belgeleri kapsamaz. Bu yedekleme Google tarafından sizin hesabınızda yapılır ve telefonun ayarlarından kapatılabilir.</li>
 </ul>
 
@@ -86,13 +88,13 @@
 <h3>In short</h3>
 <ul>
   <li>No account, sign-in or e-mail address is needed.</li>
-  <li>Everything you enter is stored <strong>on your phone</strong>. The app has no server. The internet is used only to upload your backup to your own Google Drive, if you turn that on.</li>
+  <li>Everything you enter is stored <strong>on your phone</strong>. The app has no server. The internet is used only, if you turn these on, to upload your backup to your own Google Drive and to keep your records the same on your own phones through Google Drive.</li>
   <li>We, the developer, do not collect, see, sell or share any personal data.</li>
   <li>No advertising, analytics or tracking tools are used.</li>
 </ul>
 
 <h3>Information you keep in the app</h3>
-<p>Vehicle details (plate, make, model, mileage, etc.), reminder dates, service and policy records, agent phone numbers, accident records (including the other party's details and the accident location), and the photos and documents you add are stored in the app's private storage on your device. Only you can see them; you can delete them in the app or remove everything by uninstalling the app.</p>
+<p>Vehicle details (plate, make, model, mileage, etc.), reminder dates, service and policy records, agent phone numbers, accident records (including the other party's details and the accident location), and the photos and documents you add are stored in the app's private storage on your device. Only you can see them. Records, photos and documents you delete in the app stay on your phone in "Recently deleted" for 30 days, so an accidental deletion can be undone; after 30 days they are deleted for good. To delete them right away, use "Delete all now" in "Recently deleted". Uninstalling the app removes all data and copies from the phone.</p>
 <p>When you record details of other people, such as the other driver's name and phone number after an accident, you are responsible for using them only for your own record and in line with applicable law.</p>
 
 <h3>Permissions and why they are used</h3>
@@ -107,7 +109,9 @@
 <h3>Backups</h3>
 <ul>
   <li><strong>In-app backup:</strong> when you tap "Back up", all your data is packed into one file and saved wherever you choose (e.g. Google Drive or your phone). The service you store it in is subject to its own privacy terms.</li>
-  <li><strong>Automatic Google Drive backup (optional):</strong> if you connect Google Drive on the Backup screen, the app uploads a backup of your data (including vehicle records, dates, documents, photos and accident records) directly from your phone to a hidden app folder in your own Google Drive account that only Carnelo can access. Google is asked for access to that folder only (<code>drive.appdata</code>); the rest of your Drive is not visible to the app. Backups are never sent to the developer or any other server and are subject to Google's own privacy terms. The three latest backups are kept. You can turn automatic backup off at any time with "Disconnect", and delete the backups in Drive under "Manage apps" in Google Drive settings.</li>
+  <li><strong>Daily copies on the phone:</strong> the app keeps one copy of your records a day, and one before every restore, in its private storage on your phone; the seven latest copies are kept. These copies never leave the phone, do not include photos, and are removed when the app is uninstalled.</li>
+  <li><strong>Automatic Google Drive backup (optional):</strong> if you connect Google Drive on the Backup screen, the app uploads a backup of your data (including vehicle records, dates, documents, photos and accident records) directly from your phone to a hidden app folder in your own Google Drive account that only Carnelo can access. Google is asked for access to that folder only (<code>drive.appdata</code>); the rest of your Drive is not visible to the app. Backups are never sent to the developer or any other server and are subject to Google's own privacy terms. Up to 10 backups are kept: one for each of the seven latest days that have a backup, and one a week for the three weeks before those; older ones are deleted automatically. Photos and documents are not uploaded again with every backup: each is stored once in the same folder and deleted when no kept backup needs it. You can turn automatic backup off at any time with "Disconnect", and delete the backups in Drive under "Manage apps" in Google Drive settings.</li>
+  <li><strong>Sync between my phones (optional):</strong> if you turn this on while Drive backup is connected, a copy of your records and files is placed in the same hidden app folder, and Carnelo on your other phones signed in with the same Google account updates itself from it. Deletions reach your other phones the same way. You can turn sync off, and delete the sync copy in Drive from the sync screen in Settings.</li>
   <li><strong>Android Auto Backup:</strong> Android may back up app data to the Google account on your phone. For Carnelo this covers only the database with your records, not photos or documents. It is performed by Google in your account and can be turned off in the phone's settings.</li>
 </ul>
 
