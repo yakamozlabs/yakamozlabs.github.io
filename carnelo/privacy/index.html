@@ -23,6 +23,8 @@
   h3 { font-size: 17px; margin: 20px 0 4px; }
   ul { padding-left: 20px; }
   .note { color: var(--muted); font-size: 14px; }
+  table.kvkk { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0; }
+  table.kvkk th, table.kvkk td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--muted); }
 </style>
 </head>
 <body>
@@ -30,9 +32,9 @@
 <header>
   <h1>Carnelo</h1>
   <p>Gizlilik Politikası · Privacy Policy · Yakamoz Labs</p>
-  <p class="note">Yürürlük / Effective: 15 Aralık 2026 / 15 December 2026</p>
+  <p class="note">Yürürlük / Effective: TARIH_YAZILACAK</p>
 </header>
-<nav><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
+<nav><a href="#tr">Türkçe</a><a href="#en">English</a><a href="#kvkk">Aydınlatma Metni</a><a href="../on-bilgilendirme/">Ön Bilgilendirme Formu</a><a href="../mesafeli-sozlesme/">Mesafeli Hizmet Sözleşmesi</a></nav>
 
 <section id="tr" lang="tr">
 <h2>Türkçe</h2>
@@ -96,8 +98,30 @@
 <h3>Çocuklar</h3>
 <p>Uygulama araç sahiplerine yöneliktir ve çocuklara yönelik değildir.</p>
 
-<h3>Veri sorumlusu ve haklarınız (KVKK)</h3>
-<p>Veri sorumlusu: Muhammed KÜLEKÇİ, Yakamoz Labs · <a href="mailto:yakamozlabs.apps@gmail.com">yakamozlabs.apps@gmail.com</a>. Aile planında sunucumuzda tutulan veriler, Aile planı hizmetini sunmak (sözleşmenin kurulması ve ifası, KVKK m.5/2‑c) amacıyla işlenir. 6698 sayılı KVKK'nın 11. maddesi uyarınca verilerinizin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini veya silinmesini isteme ve itiraz etme haklarınız vardır; taleplerinizi yukarıdaki e-posta adresine iletebilirsiniz.</p>
+<h3 id="kvkk">Kişisel verilerin korunması: aydınlatma metni (KVKK)</h3>
+<p>Bu bölüm, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi ve Aydınlatma Yükümlülüğü Tebliği uyarınca hazırlanmıştır. Uygulamanın yalnızca telefonunuzda kalan verileri (yukarıda "Uygulamada sakladığınız bilgiler") bize ulaşmaz; aşağıdaki işlemeler yalnızca Aile planını kullandığınızda yapılır.</p>
+<p><strong>Veri sorumlusu:</strong> Muhammed KÜLEKÇİ (Yakamoz Labs markasıyla faaliyet gösteren gerçek kişi) · Adres: ADRES_YAZILACAK · E-posta: <a href="mailto:yakamozlabs.apps@gmail.com">yakamozlabs.apps@gmail.com</a></p>
+<table class="kvkk">
+  <thead><tr><th>Amaç</th><th>İşlenen veri</th><th>Hukuki sebep (KVKK m.5/2)</th></tr></thead>
+  <tbody>
+    <tr><td>Aile planı hesabını açmak ve girişi doğrulamak</td><td>Google hesap kimliği (rastgele numara), oturum bilgileri, şifreleme için açık anahtar</td><td>(c) sözleşmenin kurulması ve ifası</td></tr>
+    <tr><td>Paylaşılan araçları aile üyeleri arasında eşitlemek</td><td>Aile üyeliği ve rolü, davetler, paylaşılan aracın rastgele numarası, şifreli kayıt ve dosyalar, dosya boyutları, kayıt tarihleri</td><td>(c) sözleşmenin ifası</td></tr>
+    <tr><td>Aboneliği doğrulamak ve yönetmek</td><td>Google Play satın alma kimliği, plan, durum, bitiş tarihi</td><td>(c) sözleşmenin ifası</td></tr>
+    <tr><td>Satın alma öncesi bilgilendirmeyi onayladığınızı ispat etmek</td><td>Hesap kimliği, satın alma kimliği, onaylanan metin sürümü ve onay zamanı</td><td>(ç) hukuki yükümlülük (Mesafeli Sözleşmeler Yönetmeliği m.20), (e) bir hakkın tesisi, kullanılması veya korunması</td></tr>
+    <tr><td>Sunucunun güvenliğini sağlamak, hataları ve kötüye kullanımı tespit etmek</td><td>Sunucu kayıtları: isteğin türü, adresi, sonucu ve süresi</td><td>(f) meşru menfaat</td></tr>
+  </tbody>
+</table>
+<p><strong>Toplama yöntemi:</strong> Veriler, uygulama üzerinden Google ile giriş yaptığınızda, ailenize katıldığınızda, araç paylaştığınızda ve abonelik satın aldığınızda elektronik ortamda, otomatik yollarla toplanır.</p>
+<p><strong>Aktarılan kişiler:</strong></p>
+<ul>
+  <li><strong>Barındırma hizmeti:</strong> Sunucumuz ve yedekleri Türkiye'de, sunucu.com.tr'nin veri merkezlerindedir. Bu şirket verileri yalnızca bizim adımıza ve talimatımızla saklayan veri işleyendir; verileriniz yurt dışına aktarılmaz.</li>
+  <li><strong>Google:</strong> Google ile giriş ve Google Play'deki satın alma, sizin Google ile doğrudan kurduğunuz ilişki kapsamında Google tarafından yürütülür ve Google'ın gizlilik koşullarına tabidir. Biz Google'a yalnızca aboneliğinizi doğrulamak için Google Play'in verdiği satın alma kimliğini iletiriz. Giriş doğrulaması sunucumuzda Google'ın açık anahtarlarıyla yapılır; giriş belgeniz Google'a gönderilmez.</li>
+  <li><strong>Yetkili kurumlar:</strong> Yalnızca kanunen zorunlu olduğunda ve talep edilen ölçüde, yetkili kamu kurum ve kuruluşlarına.</li>
+  <li>Aile üyeleriniz, sizin paylaştığınız araçların şifreli kayıtlarını ve ailede görünen adınızı görür; bu, sizin seçtiğiniz paylaşımdır.</li>
+</ul>
+<p><strong>Saklama süreleri:</strong> Yukarıdaki "Aile planı" bölümündeki süreler geçerlidir. Satın alma onayı kaydı, hesabınızı silseniz de mevzuat gereği 3 yıl saklanır ve sonra silinir. Sunucu kayıtları (log) en fazla 30 gün tutulur.</p>
+<p><strong>Haklarınız (KVKK m.11):</strong> Verilerinizin işlenip işlenmediğini öğrenme, işlenmişse bilgi isteme, işlenme amacını ve amaca uygun kullanılıp kullanılmadığını öğrenme, aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini, şartları oluşmuşsa silinmesini veya yok edilmesini ve bunların aktarılan kişilere bildirilmesini isteme, münhasıran otomatik sistemlerle analiz sonucu aleyhinize bir sonuca itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğradıysanız zararın giderilmesini talep etme haklarına sahipsiniz.</p>
+<p><strong>Başvuru:</strong> Sunucudaki hesabınızı ve verilerinizi uygulamada Aile ekranındaki "Aile hesabını sil" ile kendiniz silebilirsiniz (bu, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'deki başvuru için geliştirilmiş uygulama yoludur). Diğer talepleriniz için yazılı olarak yukarıdaki adrese ya da e-posta adresine başvurabilirsiniz. Sunucumuz e-posta adresinizi bilmediği için, talebinizin size ait hesapla eşleştirilebilmesi amacıyla uygulamadaki Aile ekranında görünen hesap bilgisini başvurunuza eklemenizi isteyebiliriz. Başvurular en geç 30 gün içinde ücretsiz olarak sonuçlandırılır.</p>
 
 <h3>Değişiklikler</h3>
 <p>Bu politika değişirse bu sayfada güncellenir ve yürürlük tarihi değiştirilir. Veri işleme şeklini değiştiren yeni bir özellik eklenirse bu politika o özellik yayınlanmadan önce güncellenir.</p>
@@ -168,8 +192,24 @@
 <h3>Children</h3>
 <p>The app is meant for vehicle owners and is not directed at children.</p>
 
-<h3>Data controller and your rights</h3>
-<p>Data controller: Muhammed KÜLEKÇİ, Yakamoz Labs · <a href="mailto:yakamozlabs.apps@gmail.com">yakamozlabs.apps@gmail.com</a>. The data kept on our server for the Family plan is processed to provide the Family plan (performance of a contract, Turkish Personal Data Protection Law No. 6698, Art. 5(2)(c)). Under Art. 11 of that law you may ask whether your data is processed, request information, ask for it to be corrected or deleted, and object; send your request to the e-mail address above.</p>
+<h3 id="kvkk-en">Data controller and your rights</h3>
+<p>This section is the privacy notice under Art. 10 of the Turkish Personal Data Protection Law No. 6698 (KVKK). Data that stays on your phone never reaches us; the processing below happens only if you use the Family plan.</p>
+<p><strong>Data controller:</strong> Muhammed KÜLEKÇİ (an individual trading as Yakamoz Labs) · Address: ADRES_YAZILACAK · E-mail: <a href="mailto:yakamozlabs.apps@gmail.com">yakamozlabs.apps@gmail.com</a></p>
+<table class="kvkk">
+  <thead><tr><th>Purpose</th><th>Data</th><th>Legal basis (KVKK Art. 5(2))</th></tr></thead>
+  <tbody>
+    <tr><td>Open your Family plan account and check sign-in</td><td>Google account ID (a random number), session data, public key for encryption</td><td>(c) entering into and performing a contract</td></tr>
+    <tr><td>Sync shared vehicles between family members</td><td>Family membership and role, invites, the shared vehicle's random number, encrypted records and files, file sizes, record times</td><td>(c) performing a contract</td></tr>
+    <tr><td>Check and manage the subscription</td><td>Google Play purchase ID, plan, state, end date</td><td>(c) performing a contract</td></tr>
+    <tr><td>Prove that you confirmed the pre-contract information before buying</td><td>Account ID, purchase ID, version of the confirmed text and time of confirmation</td><td>(ç) legal obligation (Distance Contracts Regulation Art. 20), (e) establishing, exercising or defending a right</td></tr>
+    <tr><td>Keep the server secure, find errors and abuse</td><td>Server logs: kind, path, result and duration of each request</td><td>(f) legitimate interest</td></tr>
+  </tbody>
+</table>
+<p><strong>How it is collected:</strong> electronically and automatically through the app, when you sign in with Google, join a family, share a vehicle or buy a subscription.</p>
+<p><strong>Who receives it:</strong> our hosting company sunucu.com.tr, which keeps the server and its backups in Türkiye and acts only on our instructions (data processor), so your data is not transferred abroad; Google, only the Play purchase ID to check your subscription (sign-in is checked on our server with Google's public keys, your sign-in token is not sent to Google; Google Sign-In and Google Play are services you use directly with Google under Google's terms); public authorities only where the law requires it; and your family members, who see the encrypted records of the vehicles you share and the name you show in the family.</p>
+<p><strong>How long it is kept:</strong> as in the "Family plan" section above. The purchase confirmation record is kept for 3 years as the law requires, even if you delete your account, and then deleted. Server logs are kept for at most 30 days.</p>
+<p><strong>Your rights (KVKK Art. 11):</strong> to learn whether your data is processed and request information about it, to learn the purpose and whether it is used for that purpose, to know who it is transferred to, to have it corrected or deleted and those recipients told, to object to a result against you that comes only from automated analysis, and to claim compensation for damage caused by unlawful processing.</p>
+<p><strong>Requests:</strong> you can delete your server account and data yourself with "Delete family account" on the Family screen. For other requests, write to the address or e-mail above. Because our server does not know your e-mail address, we may ask you to include the account details shown on the Family screen so the request can be matched to your account. Requests are answered free of charge within 30 days.</p>
 
 <h3>Changes</h3>
 <p>If this policy changes, this page is updated together with its effective date. If a new feature changes how data is processed, this policy is updated before that feature is released.</p>
